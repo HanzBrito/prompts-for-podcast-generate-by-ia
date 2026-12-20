@@ -1,19 +1,6 @@
 🎙️ [Cavalo de Troia Sem Senha]
 História da guerra, mensagens secretas e cibersegurança, com humor inteligente
 
-Capa do podcast: locutor de terno azul-marinho montado em um gigantesco cavalo de Troia de madeira
-
-https://img.shields.io/badge/status-em%20produ%C3%A7%C3%A3o-gold https://img.shields.io/badge/g%C3%AAnero-humor-blue https://img.shields.io/badge/tema-criptografia%20antiga-8B4513
-https://img.shields.io/badge/feito%20com-ChatGPT%20%7C%20Gemini%20%7C%20ElevenLabs-black
-
-📖 Sobre o projeto
-
-Este é um projeto de podcast de humor que conta a história real do mundo antigo, com foco em estratégias de guerra, invasões e mensagens criptografadas.
-
-A ideia é simples: generais e estrategistas da Antiguidade já tinham o mesmo problema que a segurança digital tem hoje, como impedir que o inimigo leia a sua mensagem. Cada episódio mostra como eles resolviam isso e liga essas histórias à cibersegurança moderna.
-
-O humor é inteligente, com trocadilhos e referências históricas, sem virar paródia. O objetivo é fazer o ouvinte aprender e rir ao mesmo tempo.
-
 🎯 Foco do podcast
 🏛️ História da guerra no mundo antigo
 🔐 Mensagens cifradas e criptografia antiga
@@ -67,9 +54,12 @@ text
 [x] Editar e publicar o primeiro episódio
 [x] Criar identidade visual e divulgação
 
+nosso link no spotify:
+https://open.spotify.com/show/2IBLUYa0QOHbKu3JPIxxrW
+
 
 👤 Autor
 
-[HanzBrito] Seu GitHub · Seu contato
+[HanzBrito] Seu GitHub: HanzBrito · hickbrito7@gmail.com
 
 "Na guerra e na internet, quem esconde bem a mensagem sai na frente." 🐴
